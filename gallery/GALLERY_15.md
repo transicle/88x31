@@ -64,7 +64,7 @@
   <img src="../assets/1dfecdb43fb7ec8cba76240962c09362d5ab1b95b657063b5739c8c30e58d062.gif" width="88" height="31"><br>
   <img src="../assets/1dff64235cc9b9932f6e37e17216d5de07d5999edb77e32866aa541bc753a9be.gif" width="88" height="31">
   <img src="../assets/1dff72a0c460469295da93d6d338658cfceb8e9318e8f46202b4023f4186b7e9.gif" width="88" height="31">
-  <img src="../assets/1dirlogo_2.gif" width="88" height="31">
+  <img src="../assets/1dirlogo.gif" width="88" height="31">
   <img src="../assets/1disc.gif" width="88" height="31">
   <img src="../assets/1disc7.gif" width="88" height="31">
   <img src="../assets/1dkreally.gif" width="88" height="31">
