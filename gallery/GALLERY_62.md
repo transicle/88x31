@@ -6,44 +6,44 @@
     <a href="./GALLERY_63.md">Next &rarr;</a>
   </p>
 
+  <img src="../assets/7fc53ad2e4a2de3410486c344af2070fab70b2b9ba8bf5a25ab7c9d0a8860866.gif" width="88" height="31">
   <img src="../assets/7fc6c3f2bd29067c431d7da3159ca101c2eb4a2ccb969126cda4bf0583028b42.gif" width="88" height="31">
   <img src="../assets/7fc7038e786e90f3ba98f71298f7825f15f52202d68ab7cbb6524afc3b691144.gif" width="88" height="31">
   <img src="../assets/7fc7dca258da90c8852f8415736d5851da5cb3331e229765db09ce26174203b2.gif" width="88" height="31">
   <img src="../assets/7fc918a54c21f250a31bf2912713633c82c89bdb24db4a4b1e5efbf05c882df4.gif" width="88" height="31">
   <img src="../assets/7fcb0ec7b7a36c3f75323eba1e537592d867408dabfbed70a7f61f0319186378.gif" width="88" height="31">
   <img src="../assets/7fcc2c30916c20f7957d22f66455c929db7baaf95c0a68aca46f11a905858372.gif" width="88" height="31">
-  <img src="../assets/7fce4f01db84980681d1c9edf884fe1435b5c3e8b7e14f68e5ca04f370d92d01.gif" width="88" height="31">
-  <img src="../assets/7fcf74ccc3783dffe9f8a64d74c24a0f9386a2759b5c2df45eddf70b9cdd7709.gif" width="88" height="31"><br>
+  <img src="../assets/7fce4f01db84980681d1c9edf884fe1435b5c3e8b7e14f68e5ca04f370d92d01.gif" width="88" height="31"><br>
+  <img src="../assets/7fcf74ccc3783dffe9f8a64d74c24a0f9386a2759b5c2df45eddf70b9cdd7709.gif" width="88" height="31">
   <img src="../assets/7fcfb94111c329f3f2c84068324cc697d91400506214bea9151d3d31e9cf254c.gif" width="88" height="31">
   <img src="../assets/7fd193df821864efb82cf1faa45c5a3dca4b796c87828bda50163cf8d3289beb.gif" width="88" height="31">
   <img src="../assets/7fd2ebcfc3d21acfcbebbda80ce5005ed64fb933fc894501b18a67cc91ed291c.gif" width="88" height="31">
   <img src="../assets/7fd3825b9dc6f1fa6de22b59fc0139be1ff7e0f6750ecbd81d3fb7d866274a7d.gif" width="88" height="31">
   <img src="../assets/7fd593a8f26f8f1449937895d1f68dfa86d082b9ab6e94efd940db4aba3a66de.gif" width="88" height="31">
   <img src="../assets/7fd9050a4810eb9f04e8a69168e4ba05a27578fcc013763f274497cbaff9c488.gif" width="88" height="31">
-  <img src="../assets/7fda02ec47c4ed4bba5d390865d453aac9baaa0864b54cb51a158db8d14bbdfd.gif" width="88" height="31">
-  <img src="../assets/7fdc431b5d7571440d125605766e68e203b9ffbff971b90932679fa593b0b5c0.gif" width="88" height="31"><br>
+  <img src="../assets/7fda02ec47c4ed4bba5d390865d453aac9baaa0864b54cb51a158db8d14bbdfd.gif" width="88" height="31"><br>
+  <img src="../assets/7fdc431b5d7571440d125605766e68e203b9ffbff971b90932679fa593b0b5c0.gif" width="88" height="31">
   <img src="../assets/7fdc5b01750a026aab875cad09a9933270272231276804a8a356f06ff5294ece.gif" width="88" height="31">
   <img src="../assets/7fdd497d1b6b687fc070757eabe9e8df65133c02dbf8ebf8c6a68e473acffe9f.gif" width="88" height="31">
   <img src="../assets/7fdd92206cf0b90169f8e62972374fffbcb633cb8e3d802c79bcb8ba815e8371.gif" width="88" height="31">
   <img src="../assets/7fde586a12d3aecb88e02b46a973a5c9b4d798327b4392480465a01d3b7a1b00.gif" width="88" height="31">
   <img src="../assets/7fdf5796be11e11f9ef7355ff3be4b6daf88044cd1eb4da561c10e4d06221111.gif" width="88" height="31">
   <img src="../assets/7fdf911a60ac4fbc0b30a78d41ee252a7813004b2228eb77d9daeb4dd66eeec5.gif" width="88" height="31">
-  <img src="../assets/7fe052b6f7fc6f89e48ed9ba1cea21d3874b97b5ae1f60dfa7a67db58a9caa62.gif" width="88" height="31">
-  <img src="../assets/7fe09a048f0a0282b0b6f3f6271496a21b75d77a0385906591b7700f42f05ed7.gif" width="88" height="31"><br>
+  <img src="../assets/7fe052b6f7fc6f89e48ed9ba1cea21d3874b97b5ae1f60dfa7a67db58a9caa62.gif" width="88" height="31"><br>
+  <img src="../assets/7fe09a048f0a0282b0b6f3f6271496a21b75d77a0385906591b7700f42f05ed7.gif" width="88" height="31">
   <img src="../assets/7fe1fc97ff7f2d8cc7bd68d37f8fc70612a83b4704b0952c379eec3e6114927f.gif" width="88" height="31">
   <img src="../assets/7fe21a3243b9da1ca5316c2fe89e4cdc1929710dd1aa5c3bc2bdc7e1ec137109.gif" width="88" height="31">
   <img src="../assets/7fe3ad25e806a8133b493eeb0f129386293f756ba65dbf22f410f2452cce6f92.gif" width="88" height="31">
   <img src="../assets/7fe4ba673b8d73e537cb5f67d916d9ff1d642531ab2b30179da514ea5ac38c69.gif" width="88" height="31">
   <img src="../assets/7fe511e51212d2b8d29c03b4dc2ef8982b589c9335e1e8a9a777f83cf2e922bc.gif" width="88" height="31">
   <img src="../assets/7fe5bf09cb28807a08b74bdb313d8d3a7c97bd74c8431ecc64085dd5ecf68751.gif" width="88" height="31">
-  <img src="../assets/7fe63bfce6049457b4922594f4813ea105ee8e54136c9e8f85fb8be0adb78d68.gif" width="88" height="31">
-  <img src="../assets/7fe6528a15729523042987ecbc3edb746f6a37a82fdaf21c374b619f0b2cc653.gif" width="88" height="31"><br>
+  <img src="../assets/7fe63bfce6049457b4922594f4813ea105ee8e54136c9e8f85fb8be0adb78d68.gif" width="88" height="31"><br>
+  <img src="../assets/7fe6528a15729523042987ecbc3edb746f6a37a82fdaf21c374b619f0b2cc653.gif" width="88" height="31">
   <img src="../assets/7feb1fa1bccae016430ded5bfb2a2af7e30b9ac8966868a931f07fdda7b4a456.gif" width="88" height="31">
   <img src="../assets/7febfc388ba5a6a6eb7fb026c8425427d7cb92d38c8d2a9262f6ac80f3f9c29f.gif" width="88" height="31">
   <img src="../assets/7fed5d16a94dfc95953131239fb9a52d0aa7b288ad99c9c262f834fb57d0556d.gif" width="88" height="31">
   <img src="../assets/7fedca58cab18c2c55dc188f709bff084c82b2536ef1811ab4317b83b0b64143.gif" width="88" height="31">
   <img src="../assets/7ff03e170d44daf69efb5fb8da58a035e211f73cc037a4bf7b9889ddc8db77c6.gif" width="88" height="31">
-  <img src="../assets/7ff1ebd79fe01f7563304451ce1d5340b0e5d3f104da7f16babc1792aeb4c2e2.gif" width="88" height="31">
   <img src="../assets/7ff2a30d3c939c07a05ac4cb224e0b5ba29f8c25cc63decff91fa9d786adede6.gif" width="88" height="31">
   <img src="../assets/7ff6fef966be1f64b4336577c2f2cb8f2a39a68aac755795d76f8a84a1131186.gif" width="88" height="31"><br>
   <img src="../assets/7ff97f8c6a89d3097a42f966eb77333db52557c6a399bfbf3a1f8ce2a0981ac4.gif" width="88" height="31">
@@ -77,7 +77,7 @@
   <img src="../assets/800cf44e1be0f0ca9b01d3bcf69ad8715fdcef01275fa11e3f40a077dcce8c9a.gif" width="88" height="31">
   <img src="../assets/800dcb8812ec9c48a572cf273d6a86852a1c75769e4351c1f52bb0daec335d0c.gif" width="88" height="31">
   <img src="../assets/800x600-blue.gif" width="88" height="31">
-  <img src="../assets/800x600_1.gif" width="88" height="31"><br>
+  <img src="../assets/800x600.gif" width="88" height="31"><br>
   <img src="../assets/800x600_red_1.gif" width="88" height="31">
   <img src="../assets/800x600a.gif" width="88" height="31">
   <img src="../assets/80107ecc62f49c3901299c3643a9e026088f057d7bfc0cf79014df6f96c230e0.gif" width="88" height="31">

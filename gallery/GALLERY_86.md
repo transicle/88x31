@@ -49,162 +49,162 @@
   <img src="../assets/Field_darkbaby3.gif" width="88" height="31">
   <img src="../assets/Fortress_button_57.gif" width="88" height="31">
   <img src="../assets/FoxFableBanner2.gif" width="88" height="31">
-  <img src="../assets/FreewareGuide_1.gif" width="88" height="31">
+  <img src="../assets/FreewareGuide.gif" width="88" height="31">
   <img src="../assets/Fuji_PACBottleButton.JPG" width="88" height="31">
   <img src="../assets/Fuzzy6400_button1.gif" width="88" height="31">
   <img src="../assets/G9PEJMc.gif" width="88" height="31">
   <img src="../assets/GMVIpqB.png" width="88" height="31"><br>
   <img src="../assets/Gallery_upomoc.gif" width="88" height="31">
+  <img src="../assets/Garden_14e.jpg" width="88" height="31">
   <img src="../assets/Garden_icon_art.GIF" width="88" height="31">
   <img src="../assets/George_Ruban_silval88.gif" width="88" height="31">
   <img src="../assets/Ginza_button01.jpg" width="88" height="31">
   <img src="../assets/Gods_Little_Lambs__borders_1099253.gif" width="88" height="31">
   <img src="../assets/GuestWorldbutton.gif" width="88" height="31">
-  <img src="../assets/GuestWorldbutton_1.gif" width="88" height="31">
-  <img src="../assets/HOLbiLK.gif" width="88" height="31"><br>
+  <img src="../assets/GuestWorldbutton_1.gif" width="88" height="31"><br>
+  <img src="../assets/HOLbiLK.gif" width="88" height="31">
   <img src="../assets/HOMEbutton.png" width="88" height="31">
   <img src="../assets/HP.JPG" width="88" height="31">
   <img src="../assets/Hall_smallbutton.gif" width="88" height="31">
   <img src="../assets/Hangar_MAIL.gif" width="88" height="31">
   <img src="../assets/Harvest_Moon_guide_banner13.gif" width="88" height="31">
   <img src="../assets/Heartland_1198_ie.gif" width="88" height="31">
-  <img src="../assets/Heartland_1255_colegi7.gif" width="88" height="31">
-  <img src="../assets/Heartland_1498_Graphics_banner.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_1255_colegi7.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_1498_Graphics_banner.gif" width="88" height="31">
   <img src="../assets/Heartland_1498_Graphics_onionlin.gif" width="88" height="31">
   <img src="../assets/Heartland_1539_vfemb.gif" width="88" height="31">
   <img src="../assets/Heartland_1688_geologo.gif" width="88" height="31">
   <img src="../assets/Heartland_2042_absdesigns.gif" width="88" height="31">
   <img src="../assets/Heartland_2042_button1.gif" width="88" height="31">
   <img src="../assets/Heartland_2061_linux.gif" width="88" height="31">
-  <img src="../assets/Heartland_2121_gc_icon.gif" width="88" height="31">
-  <img src="../assets/Heartland_2177_htmlib.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_2121_gc_icon.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_2177_htmlib.gif" width="88" height="31">
   <img src="../assets/Heartland_2328_move6.gif" width="88" height="31">
   <img src="../assets/Heartland_2338_Wildlife_cresnow2.gif" width="88" height="31">
   <img src="../assets/Heartland_2338_Woman_cresnow2.gif" width="88" height="31">
   <img src="../assets/Heartland_2346_images_geo.gif" width="88" height="31">
   <img src="../assets/Heartland_2538_images_gc_icon1.gif" width="88" height="31">
   <img src="../assets/Heartland_2538_images_ie_animated1.gif" width="88" height="31">
-  <img src="../assets/Heartland_2538_images_netscape_30now1.gif" width="88" height="31">
-  <img src="../assets/Heartland_2717_jayski_button.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_2538_images_netscape_30now1.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_2717_jayski_button.gif" width="88" height="31">
   <img src="../assets/Heartland_2761_images_explorer.gif" width="88" height="31">
   <img src="../assets/Heartland_2791_images_bluehome1.gif" width="88" height="31">
   <img src="../assets/Heartland_2791_images_bluelife.gif" width="88" height="31">
   <img src="../assets/Heartland_2791_images_bluelinks.gif" width="88" height="31">
   <img src="../assets/Heartland_2834_b-room.gif" width="88" height="31">
   <img src="../assets/Heartland_2834_nolpage.gif" width="88" height="31">
-  <img src="../assets/Heartland_2860_now30_button.gif" width="88" height="31">
-  <img src="../assets/Heartland_2898_hotmail.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_2860_now30_button.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_2898_hotmail.gif" width="88" height="31">
   <img src="../assets/Heartland_2914_geocities.GIF" width="88" height="31">
   <img src="../assets/Heartland_2983_800x600.jpg" width="88" height="31">
   <img src="../assets/Heartland_3287_bbw4.jpg" width="88" height="31">
   <img src="../assets/Heartland_3292_Geoc.gif" width="88" height="31">
   <img src="../assets/Heartland_3299_np.gif" width="88" height="31">
   <img src="../assets/Heartland_3321_geoicon.gif" width="88" height="31">
-  <img src="../assets/Heartland_3470_831.gif" width="88" height="31">
-  <img src="../assets/Heartland_3470_GWISH2.GIF" width="88" height="31"><br>
+  <img src="../assets/Heartland_3470_831.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_3470_GWISH2.GIF" width="88" height="31">
   <img src="../assets/Heartland_3470_smbut.gif" width="88" height="31">
   <img src="../assets/Heartland_3470_sth.gif" width="88" height="31">
   <img src="../assets/Heartland_3470_wsftp.gif" width="88" height="31">
   <img src="../assets/Heartland_3579_macmade-wht.gif" width="88" height="31">
   <img src="../assets/Heartland_3826_homesite1.gif" width="88" height="31">
   <img src="../assets/Heartland_3842_notepad1.gif" width="88" height="31">
-  <img src="../assets/Heartland_3896_anybrows.gif" width="88" height="31">
-  <img src="../assets/Heartland_3920_NET_LOGO.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_3896_anybrows.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_3920_NET_LOGO.gif" width="88" height="31">
   <img src="../assets/Heartland_3920_bw-ax.gif" width="88" height="31">
   <img src="../assets/Heartland_4099_pgscounter.gif" width="88" height="31">
   <img src="../assets/Heartland_4603_geo.gif" width="88" height="31">
   <img src="../assets/Heartland_4940_snapbug.gif" width="88" height="31">
   <img src="../assets/Heartland_4961_effribbn.gif" width="88" height="31">
   <img src="../assets/Heartland_5018_getrocketa.gif" width="88" height="31">
-  <img src="../assets/Heartland_5077_systran-.gif" width="88" height="31">
-  <img src="../assets/Heartland_5152_cred_btres04.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_5077_systran-.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_5152_cred_btres04.gif" width="88" height="31">
   <img src="../assets/Heartland_5183_blueribbon.gif" width="88" height="31">
   <img src="../assets/Heartland_5217_explorer.gif" width="88" height="31">
   <img src="../assets/Heartland_5248_macintosh.gif" width="88" height="31">
   <img src="../assets/Heartland_5651_bogsm.gif" width="88" height="31">
   <img src="../assets/Heartland_5737_shorturl.gif" width="88" height="31">
   <img src="../assets/Heartland_5960_NETNOW3.GIF" width="88" height="31">
-  <img src="../assets/Heartland_5960_gc_icon.gif" width="88" height="31">
-  <img src="../assets/Heartland_5966_images_browser2.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_5960_gc_icon.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_5966_images_browser2.gif" width="88" height="31">
   <img src="../assets/Heartland_6209_jlink.gif" width="88" height="31">
   <img src="../assets/Heartland_6421_hs25ani_cg15.gif" width="88" height="31">
   <img src="../assets/Heartland_6498_lorr2a.gif" width="88" height="31">
   <img src="../assets/Heartland_6540_photos_grandprix_gpnbutton.gif" width="88" height="31">
   <img src="../assets/Heartland_7202_klein.gif" width="88" height="31">
   <img src="../assets/Heartland_7202_toymaker.gif" width="88" height="31">
-  <img src="../assets/Heartland_7273_images_christnow.gif" width="88" height="31">
-  <img src="../assets/Heartland_7378_napp1.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_7273_images_christnow.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_7378_napp1.gif" width="88" height="31">
   <img src="../assets/Heartland_7572_123link.gif" width="88" height="31">
   <img src="../assets/Heartland_7572_mm_small.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_beendusted.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_blitzdust.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_button.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_dustbutton.gif" width="88" height="31">
-  <img src="../assets/Heartland_7673_guestbooks_dustedbutton.gif" width="88" height="31">
-  <img src="../assets/Heartland_7673_guestbooks_dusting2.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_7673_guestbooks_dustedbutton.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_7673_guestbooks_dusting2.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_dusting4.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_dusting9.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_dusting9a.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_newyear3.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_newyearblitz.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_penguinbutton.gif" width="88" height="31">
-  <img src="../assets/Heartland_7673_guestbooks_smile.gif" width="88" height="31">
-  <img src="../assets/Heartland_7673_guestbooks_wee1bttn.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_7673_guestbooks_smile.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_7673_guestbooks_wee1bttn.gif" width="88" height="31">
   <img src="../assets/Heartland_7673_guestbooks_wofani.gif" width="88" height="31">
   <img src="../assets/Heartland_7798_get_shockwave_essentials.gif" width="88" height="31">
   <img src="../assets/Heartland_7798_ie_animated.gif" width="88" height="31">
   <img src="../assets/Heartland_7798_netnow3.gif" width="88" height="31">
   <img src="../assets/Heartland_8019_Memberships_dbwbutton.gif" width="88" height="31">
   <img src="../assets/Heartland_8019_Spirit_k2mh88x31.gif" width="88" height="31">
-  <img src="../assets/Heartland_8020_mircnow.gif" width="88" height="31">
-  <img src="../assets/Heartland_8069_nedgen2.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_8020_mircnow.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_8069_nedgen2.gif" width="88" height="31">
   <img src="../assets/Heartland_8148_adopt_gr.gif" width="88" height="31">
   <img src="../assets/Heartland_8148_jlujeri.gif" width="88" height="31">
   <img src="../assets/Heartland_8270_ieplor3.gif" width="88" height="31">
   <img src="../assets/Heartland_8280_mirc.gif" width="88" height="31">
   <img src="../assets/Heartland_8883_images_geocities.jpg" width="88" height="31">
   <img src="../assets/Heartland_8883_images_gettv.gif" width="88" height="31">
-  <img src="../assets/Heartland_8883_images_listbotjoin.gif" width="88" height="31">
-  <img src="../assets/Heartland_9070_netnow3.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_8883_images_listbotjoin.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_9070_netnow3.gif" width="88" height="31">
   <img src="../assets/Heartland_9239_ppntag1.gif" width="88" height="31">
   <img src="../assets/Heartland_9268_logoblogsearch.gif" width="88" height="31">
   <img src="../assets/Heartland_9290_dh_snmini6.gif" width="88" height="31">
   <img src="../assets/Heartland_9354_bvbrows.gif" width="88" height="31">
   <img src="../assets/Heartland_9560_Bars_eternal-life.gif" width="88" height="31">
   <img src="../assets/Heartland_9696_freeware.gif" width="88" height="31">
-  <img src="../assets/Heartland_Acres_1091_eolbutton.gif" width="88" height="31">
-  <img src="../assets/Heartland_Acres_1203_wacky.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_Acres_1091_eolbutton.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_Acres_1203_wacky.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_abutton.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_ani_kk.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_ani_mah.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_anibutn.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_anibutton2.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_animwren.gif" width="88" height="31">
-  <img src="../assets/Heartland_Acres_1731_bannerld.gif" width="88" height="31">
-  <img src="../assets/Heartland_Acres_1731_c5.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_Acres_1731_bannerld.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_Acres_1731_c5.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_candyl.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_gclbutton.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_irish.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_jeabut.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_jeabut2.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_lolly.gif" width="88" height="31">
-  <img src="../assets/Heartland_Acres_1731_prbut.gif" width="88" height="31">
-  <img src="../assets/Heartland_Acres_1731_qsdesign.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_Acres_1731_prbut.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_Acres_1731_qsdesign.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_qslair.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_qstemple.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_squ.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_tinasbut3.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_tobi-button.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1731_vanity6.gif" width="88" height="31">
-  <img src="../assets/Heartland_Acres_1806_dhminilink1.jpg" width="88" height="31">
-  <img src="../assets/Heartland_Acres_1806_logo5.gif" width="88" height="31"><br>
+  <img src="../assets/Heartland_Acres_1806_dhminilink1.jpg" width="88" height="31"><br>
+  <img src="../assets/Heartland_Acres_1806_logo5.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1879_cybr_btn.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_1923_animated_logo.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_2165_booj07.jpg" width="88" height="31">
   <img src="../assets/Heartland_Acres_2569_credit.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_2569_link_7rings2.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_2569_link_aislinn.gif" width="88" height="31">
-  <img src="../assets/Heartland_Acres_2569_link_elite.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_2569_link_gotgraphics.gif" width="88" height="31"><br>
   <img src="../assets/Heartland_Acres_2569_link_hmglogo.gif" width="88" height="31">
   <img src="../assets/Heartland_Acres_2569_link_invidia.jpg" width="88" height="31">
